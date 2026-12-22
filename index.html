@@ -1,0 +1,71 @@
+
+<div class="app">
+  <aside class="sidebar">
+    <h2>🛵 DeliveryPro</h2>
+    <p>FOOD DELIVERY ADMIN</p>
+    <button onclick="showPage('Dashboard')">📊 Dashboard</button>
+    <button onclick="showPage('Orders')">📦 Orders</button>
+    <button onclick="showPage('Restaurants')">🍽️ Restaurants</button>
+    <button onclick="showPage('Delivery Partners')">🛵 Delivery Partners</button>
+    <button onclick="showPage('Tracking')">📍 Live Tracking</button>
+    <button onclick="showPage('Payments')">💳 Payments</button>
+    <button onclick="showPage('Customers')">👥 Customers</button>
+    <button onclick="showPage('Reviews')">⭐ Reviews</button>
+    <button onclick="showPage('Reports')">📈 Reports</button>
+    <button onclick="showPage('Settings')">⚙️ Settings</button>
+  </aside>
+
+  <main class="main">
+    <header>
+      <div>
+        <h1 id="pageTitle">Dashboard</h1>
+        <p>Food delivery management system</p>
+      </div>
+      <button onclick="showPage('Login')">👤 Admin</button>
+    </header>
+
+    <section class="welcome">
+      <h2>Welcome to DeliveryPro! 🛵</h2>
+      <p>Manage orders, restaurants and deliveries in one place.</p>
+    </section>
+
+    <section class="stats">
+      <div class="stat"><h3>Total Orders</h3><strong id="totalOrders">128</strong></div>
+      <div class="stat"><h3>Revenue</h3><strong>₹24,500</strong></div>
+      <div class="stat"><h3>Active Deliveries</h3><strong>18</strong></div>
+      <div class="stat"><h3>Customers</h3><strong>350</strong></div>
+    </section>
+
+    <section class="panel">
+      <h2 id="sectionTitle">Order Management</h2>
+      <div class="actions">
+        <input id="searchOrder" placeholder="Search orders..." oninput="renderOrders()">
+        <button onclick="addOrder()">+ Add Order</button>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Order ID</th>
+              <th>Customer</th>
+              <th>Restaurant</th>
+              <th>Amount</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="orderList"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Delivery Tracking</h2>
+      <p>Monitor order progress and delivery status.</p>
+      <div id="trackingList"></div>
+    </section>
+
+    <footer>© 2026 DeliveryPro | Food Delivery Management</footer>
+  </main>
+</div>
